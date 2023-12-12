@@ -10,7 +10,7 @@ Once you have `Git` installed, you will want to update your profile. First, open
 
 Then set your email address with the following: 
 
-`git config --global user.name "your-github-email@here.com"`
+`git config --global user.email "your-github-email@here.com"`
 
 ### Adding SSH keys
 In order to clone the repo, you will need to setup your SSH keys. In order to generate a key, run the following command in your GitBash terminal:
