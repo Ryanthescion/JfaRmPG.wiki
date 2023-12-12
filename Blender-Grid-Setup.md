@@ -17,3 +17,5 @@ To Enable grid snapping you can either hold _ctrl_ while extruding or moving edg
 
 You can also snap objects to the grid after the fact by selecting the object/line/face/vertex pressing _Shift + S_ to pull up the snap wheel menu and select snap to grid
 ![snap wheel](https://github.com/Ryanthescion/JfaRmPG/assets/132601869/df10338b-e9c3-4538-8866-5db4ac0c4fcd)
+
+I'd recommend saving this as a blank project so you don't have to go through these steps every time you want to model a new asset.
