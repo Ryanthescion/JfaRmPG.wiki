@@ -12,6 +12,7 @@ _Step 3_: Go back to the overlay drop down menu and set the number of subdivisio
 ![subdivisions](https://github.com/Ryanthescion/JfaRmPG/assets/132601869/3231f232-2861-49ca-b384-513aa7f049f7)
 
 To Enable grid snapping you can either hold _ctrl_ while extruding or moving edges/faces/etc. or by turning on the snap magnet in the top center of the screen.
+
 ![snap magnet](https://github.com/Ryanthescion/JfaRmPG/assets/132601869/dc4d2cf4-3917-4cb3-b858-276fc95db0f2)
 
 You can also snap objects to the grid after the fact by selecting the object/line/face/vertex pressing _Shift + S_ to pull up the snap wheel menu and select snap to grid
