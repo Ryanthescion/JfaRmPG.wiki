@@ -17,7 +17,7 @@ In order to clone the repo, you will need to setup your SSH keys. In order to ge
 
 `ssh-keygen -t ed25519 -C "your-github-email@here.com"`
 
-This will then generate an SSH key using the `ed25519` protocol. To copy the key onto your clipboard, run the following command:
+You will be prompted to enter a name and passphrase. Simply hit enter without typing anything. This will then generate an SSH key using the `ed25519` protocol. To copy the key onto your clipboard, run the following command:
 
 `clip < ~/.ssh/id_25519.pub`
 
