@@ -1,4 +1,4 @@
-##Setting Up The 3D Grid
+## Setting Up The 3D Grid
 
 Doing low poly modeling with pixel art texturing can be simplified by snapping objects to a predetermined grid.
 
