@@ -19,7 +19,7 @@ In order to clone the repo, you will need to setup your SSH keys. In order to ge
 
 You will be prompted to enter a name and passphrase. Simply hit enter without typing anything. This will then generate an SSH key using the `ed25519` protocol. To copy the key onto your clipboard, run the following command:
 
-`clip < ~/.ssh/id_25519.pub`
+`clip < ~/.ssh/id_ed25519.pub`
 
 Once this is done, navigate to your GitHub profile. Under settings, select SSH keys. Select the option to add a new key, and past your key into the box. Do not change anything about what was pasted. Add a meaningful name to your key.
 
